@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:53:31.947Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T19:06:52.750Z",
+  "date": "2026-12-09",
   "entries": [
+    {
+      "id": "eonet-EONET_26968",
+      "date": "2026-12-09T12:00:00Z",
+      "category": "natural-event",
+      "title": "Tropical Cyclone Kaani",
+      "summary": "Severe storm — ongoing, tracked since Dec 8, 2026.",
+      "lat": 1.4,
+      "lon": 78.1,
+      "bodyId": "earth",
+      "sourceName": "NASA EONET",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+      "kidSuitable": true
+    },
     {
       "id": "eonet-EONET_26868",
       "date": "2026-12-05T00:00:00Z",
@@ -18,12 +31,12 @@
     },
     {
       "id": "eonet-EONET_26869",
-      "date": "2026-12-08T06:00:00Z",
+      "date": "2026-12-09T12:00:00Z",
       "category": "natural-event",
       "title": "Tropical Cyclone Bertrand",
       "summary": "Severe storm — ongoing, tracked since Dec 3, 2026.",
-      "lat": -6.5,
-      "lon": 81.2,
+      "lat": -7.5,
+      "lon": 79.6,
       "bodyId": "earth",
       "sourceName": "NASA EONET",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
@@ -43,19 +56,6 @@
       "kidSuitable": true
     },
     {
-      "id": "eonet-EONET_26865",
-      "date": "2026-12-01T10:16:00Z",
-      "category": "natural-event",
-      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
-      "summary": "Wildfire — ongoing, tracked since Dec 1, 2026.",
-      "lat": 42.936235,
-      "lon": -118.710841,
-      "bodyId": "earth",
-      "sourceName": "NASA EONET",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
-      "kidSuitable": true
-    },
-    {
       "id": "ll2-269aaac7-1875-4fd8-88df-dadfdea16c50",
       "date": "2026-12-09T23:25:00Z",
       "category": "launch",
@@ -71,16 +71,16 @@
     },
     {
       "id": "ll2-8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "date": "2026-12-10T14:01:00Z",
+      "date": "2026-12-10T14:00:00Z",
       "category": "launch",
       "title": "Falcon 9 Block 5 | NROL-53",
-      "summary": "Lifts off Dec 10, 14:01 UTC from Vandenberg SFB, CA, USA.",
+      "summary": "Lifts off Dec 10, 14:00 UTC from Vandenberg SFB, CA, USA.",
       "lat": 34.632,
       "lon": -120.611,
       "bodyId": "earth",
       "sourceName": "Launch Library 2",
       "sourceUrl": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53",
-      "startsAt": "2026-12-10T14:01:00Z",
+      "startsAt": "2026-12-10T14:00:00Z",
       "kidSuitable": true
     },
     {
@@ -98,42 +98,42 @@
       "kidSuitable": true
     },
     {
-      "id": "otd-1208-2010-0",
-      "date": "2026-12-08T16:53:31.915Z",
+      "id": "otd-1209-2006-0",
+      "date": "2026-12-09T19:06:51.397Z",
       "category": "on-this-day",
-      "title": "2010: With the second launch of the Falcon 9, and the first launch of the Dragon, SpaceX becomes the first private company to successfully launch, orbit and recover a spacecraft.",
-      "summary": "SpaceX COTS Demo Flight 1 was the first orbital spaceflight of the Dragon cargo spacecraft, and the second overall flight of the Falcon 9 rocket manufactured by SpaceX.",
+      "title": "2006: Space Shuttle program: Space Shuttle Discovery is launched on STS-116 carrying the P5 truss segment of the International Space Station.",
+      "summary": "The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration (NASA), which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011.",
       "lat": null,
       "lon": null,
       "bodyId": "earth",
       "sourceName": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
       "kidSuitable": true
     },
     {
-      "id": "otd-1208-2010-1",
-      "date": "2026-12-08T16:53:31.915Z",
+      "id": "otd-1209-1946-1",
+      "date": "2026-12-09T19:06:51.397Z",
       "category": "on-this-day",
-      "title": "2010: The Japanese solar-sail spacecraft IKAROS passes the planet Venus at a distance of about 80,800 km (50,200 mi).",
-      "summary": "Solar sails are a method of spacecraft propulsion using radiation pressure exerted by sunlight on large surfaces. A number of spaceflight missions to test solar propulsion and navigation have been proposed since the 1980s.",
+      "title": "1946: The subsequent Nuremberg trials begin with the Doctors' Trial, prosecuting physicians and officers alleged to be involved in Nazi human experimentation and mass murder under the guise of euthanasia.",
+      "summary": "The subsequent Nuremberg trials were twelve trials for war crimes committed by the leaders of Nazi Germany (1933–1945).",
       "lat": null,
       "lon": null,
       "bodyId": "earth",
       "sourceName": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Solar_sail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Subsequent_Nuremberg_trials",
       "kidSuitable": true
     },
     {
-      "id": "otd-1208-1660-2",
-      "date": "2026-12-08T16:53:31.915Z",
+      "id": "otd-1209-1822-2",
+      "date": "2026-12-09T19:06:51.397Z",
       "category": "on-this-day",
-      "title": "1660: A woman (either Margaret Hughes or Anne Marshall) appears on an English public stage for the first time, in the role of Desdemona in a production of Shakespeare's play Othello.",
-      "summary": "Margaret Hughes, also Peg Hughes or Margaret Hewes, was an English actress who is often credited as the first professional actress on the English stage, as a result of her appearance on 8 December 1660.",
+      "title": "1822: French physicist Augustin-Jean Fresnel, in a memoir read to the Academy of Sciences, coins the terms linear polarization, circular polarization, and elliptical polarization, and reports a direct refraction experiment verifying his theory that optical rotation is a form of b…",
+      "summary": "Augustin-Jean Fresnel was a French civil engineer and physicist whose research in optics led to the almost unanimous acceptance of the wave theory of light, fully supplanting Newton's corpuscular theory, from the late 1830s until the end of the 19th century.",
       "lat": null,
       "lon": null,
       "bodyId": "earth",
       "sourceName": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Margaret_Hughes",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustin-Jean_Fresnel",
       "kidSuitable": true
     }
   ]
