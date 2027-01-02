@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T13:47:42.743Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T12:24:41.989Z",
+  "date": "2027-01-02",
   "entries": [
     {
       "id": "eonet-EONET_27375",
@@ -98,42 +98,42 @@
       "kidSuitable": true
     },
     {
-      "id": "otd-0101-1998-0",
-      "date": "2027-01-01T13:47:36.537Z",
+      "id": "otd-0102-2004-0",
+      "date": "2027-01-02T12:24:41.841Z",
       "category": "on-this-day",
-      "title": "1998: Argentinian physicist Juan Maldacena publishes a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
-      "summary": "Juan Martín Maldacena is an Argentine theoretical physicist and the Carl P. Feinberg Professor in the School of Natural Sciences at the Institute for Advanced Study, Princeton. He has made significant contributions to the foundations of string theory and quantum gravity.",
+      "title": "2004: Stardust successfully flies past Comet Wild 2, collecting samples that are returned to Earth.",
+      "summary": "Stardust was a 385-kilogram robotic space probe launched by NASA on 7 February 1999. Its primary mission was to collect dust samples from the coma of comet Wild 2, as well as samples of cosmic dust, and return them to Earth for analysis.",
       "lat": null,
       "lon": null,
       "bodyId": "earth",
       "sourceName": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Maldacena",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
       "kidSuitable": true
     },
     {
-      "id": "otd-0101-1818-1",
-      "date": "2027-01-01T13:47:36.537Z",
+      "id": "otd-0102-1959-1",
+      "date": "2027-01-02T12:24:41.841Z",
       "category": "on-this-day",
-      "title": "1818: Mary Wollstonecraft Shelley (anonymously) publishes the pioneering work of science fiction, Frankenstein; or, The Modern Prometheus, in London.",
-      "summary": "Mary Wollstonecraft Shelley was an English novelist who wrote the Gothic novel Frankenstein; or, The Modern Prometheus (1818), which is considered an early example of science fiction.",
+      "title": "1959: Luna 1, the first spacecraft to reach the vicinity of the Moon and to orbit the Sun, is launched by the Soviet Union.",
+      "summary": "Luna 1, also known as Mechta, E-1 No.4 and First Lunar Rover, was the first spacecraft to reach the vicinity of Earth's Moon, the first spacecraft to leave Earth's orbit, and the first to be placed in heliocentric orbit.",
       "lat": null,
       "lon": null,
       "bodyId": "earth",
       "sourceName": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mary_Shelley",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Luna_1",
       "kidSuitable": true
     },
     {
-      "id": "otd-0101-1801-2",
-      "date": "2027-01-01T13:47:36.537Z",
+      "id": "otd-0102-1921-2",
+      "date": "2027-01-02T12:24:41.841Z",
       "category": "on-this-day",
-      "title": "1801: Ceres, the largest and first known object in the Asteroid belt, is discovered by Giuseppe Piazzi.",
-      "summary": "Ceres is a dwarf planet and asteroid in the main asteroid belt between the orbits of Mars and Jupiter. It was the first object identified in the asteroid belt, discovered on 1 January 1801 by Giuseppe Piazzi at Palermo Astronomical Observatory in Sicily, and announced as a new pl…",
+      "title": "1921: World premiere of the science fiction play R.U.R. by the Czech writer Karel Čapek in a theater in Hradec Králové.",
+      "summary": "R.U.R. is a 1920 science fiction play by the Czech writer Karel Čapek. \"R.U.R.\" stands for Rossumovi Univerzální Roboti.",
       "lat": null,
       "lon": null,
       "bodyId": "earth",
       "sourceName": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/R.U.R.",
       "kidSuitable": true
     }
   ]
